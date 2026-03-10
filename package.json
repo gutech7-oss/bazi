@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-bazi",
+  "version": "1.0.0",
+  "description": "八字计算插件 - 根据公历或农历生日计算八字命盘",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": ["bazi", "八字", "命理", "astrology"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "solarlunar": "^3.1.0"
+  },
+  "workbuddy": {
+    "name": "八字计算助手",
+    "description": "根据公历或农历生日计算八字命盘，提供年柱、月柱、日柱、时柱等详细信息",
+    "icon": "🔮",
+    "category": "tools",
+    "version": "1.0.0"
+  }
+}
