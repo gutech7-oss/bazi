@@ -1,6 +1,6 @@
-# OpenClaw 八字计算插件
+# WorkBuddy八字计算插件
 
-根据公历或农历生日计算八字命盘的 CodeBuddy 插件。
+根据公历或农历生日计算八字命盘的 WorkBuddy 插件。
 
 ## 功能特性
 
